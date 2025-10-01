@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>CONTECH — Planos de Consultoria (Presencial & Remoto)</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue:#2196F3;
+      --dark:#003366;
+      --black:#000000;
+      --muted:#6b7280;
+      --card:#ffffff;
+      --bg:#f7fbff;
+      --glass: rgba(255,255,255,0.6);
+      --container: 1100px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial; margin:0; background:linear-gradient(180deg,#f3f9ff 0%, #ffffff 60%); color:var(--black)}
+    .wrap{max-width:var(--container);margin:32px auto;padding:24px}
+
+    /* Header / Capa */
+    .hero{display:flex;gap:24px;align-items:center;padding:28px;border-radius:14px;background:linear-gradient(90deg,var(--blue) 0%, #6fb3ff 100%);color:white}
+    .logo{height:78px}
+    .hero h1{margin:0;font-size:28px;letter-spacing:-0.5px}
+    .hero p{margin:6px 0 0;color:rgba(255,255,255,0.95)}
+
+    /* Grid */
+    .grid{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:22px}
+    @media (max-width:900px){.grid{grid-template-columns:1fr}}
+
+    .card{background:var(--card);border-radius:12px;padding:18px;box-shadow:0 6px 20px rgba(13,38,76,0.06);border:1px solid rgba(3,15,33,0.04)}
+    .card h2{margin:0 0 8px;font-size:18px;color:var(--dark)}
+    .card p.lead{margin:0 0 14px;color:var(--muted)}
+
+    .plans{display:flex;flex-direction:column;gap:12px}
+    .plan{display:flex;justify-content:space-between;align-items:center;padding:12px;border-radius:10px;background:linear-gradient(180deg,#ffffff, #fbfdff);border:1px solid rgba(3,15,33,0.03)}
+    .plan .meta{max-width:70%}
+    .plan h3{margin:0;font-size:15px}
+    .plan p{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .price{font-weight:700;color:var(--blue);min-width:120px;text-align:right}
+
+    .cta-row{display:flex;gap:12px;margin-top:14px}
+    .btn{display:inline-flex;align-items:center;gap:10px;padding:10px 14px;border-radius:10px;border:0;cursor:pointer;font-weight:600}
+    .btn-primary{background:var(--blue);color:white}
+    .btn-outline{background:transparent;border:1px solid rgba(3,15,33,0.08)}
+
+    .contact{display:flex;flex-direction:column;gap:6px}
+    .muted{color:var(--muted);font-size:13px}
+
+    footer{margin-top:22px;text-align:center;color:var(--muted);font-size:13px}
+
+    /* Small helpers */
+    .badge{display:inline-block;background:rgba(33,150,243,0.12);color:var(--blue);padding:6px 8px;border-radius:8px;font-weight:600;font-size:13px}
+    .divider{height:1px;background:linear-gradient(90deg,transparent,rgba(3,15,33,0.06),transparent);margin:16px 0;border-radius:2px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <img src="Contech.jpeg" alt="CONTECH logo" class="logo" onerror="this.style.display='none'">
+      <div>
+        <h1>Planos de Consultoria — CONTECH</h1>
+        <p>Presencial e Remoto • Soluções em TI, PABX, Cloud, Automação e Suporte</p>
+        <div style="margin-top:10px"><span class="badge">Atendimento: Presencial & Remoto</span></div>
+      </div>
+    </header>
+
+    <main class="grid">
+      <!-- Presencial -->
+      <section class="card">
+        <h2>Consultoria Presencial</h2>
+        <p class="lead">Atendimento local com diagnóstico in loco, execução de demandas e treinamento presencial. Ideal para empresas que precisam de suporte prático e imediato.</p>
+
+        <div class="plans">
+          <div class="plan">
+            <div class="meta"><h3>💡 Consultoria por Hora</h3><p>Ideal para demandas rápidas e pontuais. Cobrança mínima de 2 horas.</p></div>
+            <div class="price">R$ 220/h</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>⏱ Meio Período (4h)</h3><p>Atendimento presencial de 4 horas, análise e solução imediata + relatório simples.</p></div>
+            <div class="price">R$ 850</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>💼 Dia Inteiro (8h)</h3><p>Dia dedicado para planejamento, execução de melhorias e entrega de relatório completo.</p></div>
+            <div class="price">R$ 1.600</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>📅 Plano Mensal (Presencial)</h3><p>Visitas pré-agendadas até 8h/mês + suporte remoto entre visitas.</p></div>
+            <div class="price">A partir de R$ 2.500/mês</div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+        <div class="contact">
+          <div class="muted">Observações:</div>
+          <div class="muted">- Valores podem variar conforme deslocamento e complexidade.</div>
+          <div class="muted">- Projetos especiais (PABX, migração cloud, chatbots) orçados à parte.</div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/5521993962050" target="_blank">📲 Contatar via WhatsApp</a>
+          <button class="btn btn-outline" onclick="window.print()">🖨 Imprimir / Salvar PDF</button>
+        </div>
+      </section>
+
+      <!-- Remoto -->
+      <section class="card">
+        <h2>Consultoria Remota</h2>
+        <p class="lead">Atendimento remoto com flexibilidade e rapidez. Ideal para suporte contínuo, acompanhamento de projetos e automações.</p>
+
+        <div class="plans">
+          <div class="plan">
+            <div class="meta"><h3>💻 Consultoria por Hora (Remota)</h3><p>Atendimento via Zoom/Meet. Cobrança mínima de 1 hora.</p></div>
+            <div class="price">R$ 180/h</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>🎯 Pacote 5h</h3><p>Horas flexíveis para usar sob demanda — bom para correções rápidas.</p></div>
+            <div class="price">R$ 800</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>🔧 Pacote 10h</h3><p>Acompanhamento de projetos e suporte durante a execução. Atendimento em horário comercial.</p></div>
+            <div class="price">R$ 1.500</div>
+          </div>
+
+          <div class="plan">
+            <div class="meta"><h3>📈 Plano Mensal (Remoto)</h3><p>Até 12h/mês, atendimento prioritário por WhatsApp e relatórios mensais.</p></div>
+            <div class="price">A partir de R$ 2.000/mês</div>
+          </div>
+        </div>
+
+        <div class="divider"></div>
+        <div class="contact">
+          <div class="muted">Observações:</div>
+          <div class="muted">- Horas não utilizadas não são acumulativas (exceto pacotes especiais).</div>
+          <div class="muted">- Descontos para contratos longos e clientes recorrentes.</div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://wa.me/5521993962050" target="_blank">📲 Contratar Agora</a>
+          <a class="btn btn-outline" href="#contact">✉️ Solicitar Proposta</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- Seção de contato completa -->
+    <section id="contact" class="card" style="margin-top:22px">
+      <h2>Fale com a CONTECH</h2>
+      <p class="lead">Pronto para transformar sua TI? Entre em contato e agende uma avaliação.</p>
+
+      <div style="display:flex;flex-wrap:wrap;gap:20px;align-items:center">
+        <div style="min-width:240px">
+          <div style="font-weight:700">CONTECH — Agência de Inteligência Artificial</div>
+          <div class="muted">E-mail: <a href="mailto:contato@contech.inf.br">contato@contech.inf.br</a></div>
+          <div class="muted">WhatsApp: <a href="https://wa.me/5521993962050" target="_blank">(21) 99396-2050</a></div>
+          <div class="muted">Site: <a href="https://contech.inf.br" target="_blank">contech.inf.br</a></div>
+        </div>
+
+        <div style="flex:1">
+          <p class="muted">Resumo rápido dos diferenciais:</p>
+          <ul class="muted">
+            <li>Equipe com experiência em hospitais, cloud e automações (PABX, chatbots, fluxos).</li>
+            <li>Planos flexíveis: por hora, pacotes ou mensalidades.</li>
+            <li>Relatórios e plano de ação entregues em todas as prestações de serviço.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="margin-top:14px">
+        <a class="btn btn-primary" href="https://wa.me/5521993962050" target="_blank">📲 Agendar Avaliação</a>
+        <button class="btn btn-outline" onclick="window.print()">🖨 Imprimir / Salvar PDF</button>
+      </div>
+    </section>
+
+    <footer>
+      © CONTECH — Todos os direitos reservados • Desenvolvido por Rafael Lúcio
+    </footer>
+  </div>
+</body>
+</html>
