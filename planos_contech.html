@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planos de Consultoria - CONTECH</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background-color: #0a3d62;
+      color: #fff;
+      text-align: center;
+      padding: 30px 15px;
+    }
+    header img {
+      max-height: 80px;
+      margin-bottom: 15px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      color: #0a3d62;
+    }
+    .plans {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .plan {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.2s ease;
+    }
+    .plan:hover {
+      transform: translateY(-5px);
+    }
+    .plan h3 {
+      color: #0a3d62;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-size: 1.4rem;
+      font-weight: bold;
+      margin: 10px 0;
+      color: #1e90ff;
+    }
+    .features {
+      text-align: left;
+      margin: 15px 0;
+      list-style: none;
+      padding: 0;
+    }
+    .features li {
+      margin-bottom: 8px;
+    }
+    .features li i {
+      color: #1e90ff;
+      margin-right: 8px;
+    }
+    .cta {
+      display: inline-block;
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #1e90ff;
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s ease;
+    }
+    .cta:hover {
+      background-color: #0a66c2;
+    }
+    footer {
+      background-color: #0a3d62;
+      color: #fff;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #1e90ff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="https://raw.githubusercontent.com/rlucio01/planos_consultoria/main/Contech.jpeg" alt="Logo CONTECH">
+    <h1>Planos de Consultoria CONTECH</h1>
+    <p>Consultoria em TI para micro e pequenas empresas</p>
+  </header>
+
+  <div class="container">
+    <h2>💼 Consultoria Presencial</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Por Hora</h3>
+        <p class="price">R$ 250/h</p>
+        <ul class="features">
+          <li><i class="fas fa-user-tie"></i>Atendimento presencial</li>
+          <li><i class="fas fa-clock"></i>Cobrança mínima: 2h</li>
+          <li><i class="fas fa-file-alt"></i>Relatório resumido</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Solicitar</a>
+      </div>
+      <div class="plan">
+        <h3>Pacote 10h</h3>
+        <p class="price">R$ 2.000</p>
+        <ul class="features">
+          <li><i class="fas fa-sync-alt"></i>Uso flexível das horas</li>
+          <li><i class="fas fa-star"></i>Atendimento prioritário</li>
+          <li><i class="fas fa-file-alt"></i>Relatório detalhado</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Solicitar</a>
+      </div>
+      <div class="plan">
+        <h3>Plano Mensal</h3>
+        <p class="price">A partir de R$ 3.500/mês</p>
+        <ul class="features">
+          <li><i class="fas fa-clock"></i>Até 20h de consultoria</li>
+          <li><i class="fas fa-bolt"></i>Suporte emergencial</li>
+          <li><i class="fas fa-chart-line"></i>Relatório mensal completo</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Assinar</a>
+      </div>
+    </div>
+
+    <h2>🌐 Consultoria Remota</h2>
+    <div class="plans">
+      <div class="plan">
+        <h3>Por Hora</h3>
+        <p class="price">R$ 180/h</p>
+        <ul class="features">
+          <li><i class="fas fa-laptop"></i>Atendimento via Zoom/Google Meet</li>
+          <li><i class="fas fa-clock"></i>Cobrança mínima: 1h</li>
+          <li><i class="fas fa-file-alt"></i>Relatório simples</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Solicitar</a>
+      </div>
+      <div class="plan">
+        <h3>Pacote 10h</h3>
+        <p class="price">R$ 1.500</p>
+        <ul class="features">
+          <li><i class="fas fa-sync-alt"></i>Uso flexível das horas</li>
+          <li><i class="fas fa-headset"></i>Suporte horário comercial</li>
+          <li><i class="fas fa-file-alt"></i>Relatório detalhado</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Solicitar</a>
+      </div>
+      <div class="plan">
+        <h3>Plano Mensal</h3>
+        <p class="price">A partir de R$ 2.000/mês</p>
+        <ul class="features">
+          <li><i class="fas fa-clock"></i>Até 12h de consultoria remota</li>
+          <li><i class="fas fa-comments"></i>Atendimento prioritário WhatsApp</li>
+          <li><i class="fas fa-chart-line"></i>Relatório mensal com indicadores</li>
+        </ul>
+        <a href="https://wa.me/5521993962050" target="_blank" class="cta">Assinar</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 CONTECH – Consultoria em TI | <a href="https://wa.me/5521993962050" target="_blank">Fale pelo WhatsApp</a></p>
+  </footer>
+</body>
+</html>
